@@ -1,0 +1,7 @@
+name: qbittorrent
+version: "1.0.0"
+app_version: "4.5.2"
+catalog: MonCataloguePerso
+train: stable
+description: "Client torrent basé sur Qt et libtorrent"
+icon: https://raw.githubusercontent.com/tonuser/custom-catalog/main/qbittorrent/icon.png
